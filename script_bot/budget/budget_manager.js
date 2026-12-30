@@ -103,8 +103,10 @@ function canUseModel(model) {
 
     // Map tên model sang nhóm quota. Bổ sung thêm nếu có model mới.
     let limitGroup = null;
-    if (model.includes('flash-lite')) limitGroup = quotaConfig.FLASH_LITE;
-    else if (model.includes('embedding')) limitGroup = quotaConfig.EMBEDDING;
+    if (model.includes('embedding')) limitGroup = quotaConfig.EMBEDDING;
+    else if (model.includes('gemma')) limitGroup = quotaConfig.GEMMA;
+    else if (model.includes('flash-lite')) limitGroup = quotaConfig.FLASH_LITE;
+    else if (model.includes('flash')) limitGroup = quotaConfig.FLASH_PREMIUM;
 
     if (!limitGroup || !limitGroup.MAX_RPD) return true; // không có giới hạn khai báo -> cho qua
 
