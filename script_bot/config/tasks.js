@@ -17,7 +17,8 @@ module.exports = {
         
         // Tầng 3
         'DAILY_BRIEFING': { model: models.LAYER3_MODEL_PREMIUM, provider: 'google' },
-        'MONTHLY_REPORT': { model: models.LAYER3_MODEL_PREMIUM, provider: 'google' }
+        'MONTHLY_REPORT': { model: models.LAYER3_MODEL_PREMIUM, provider: 'google' },
+        'TRENDS_IDEAS': { model: models.LAYER3_MODEL_PREMIUM, provider: 'google' }
     },
     
     // ==========================================
