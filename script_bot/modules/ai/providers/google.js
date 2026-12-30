@@ -14,11 +14,11 @@ class GoogleProvider extends BaseProvider {
     async handleRateLimit(modelName) {
         let rpmLimit = 5; // Mặc định khắt khe nhất (5 RPM)
         
-        if (modelName.includes('embedding')) rpmLimit = 100;
-        else if (modelName.includes('gemma')) rpmLimit = 30;
-        else if (modelName === 'gemini-3.1-flash-lite') rpmLimit = 15;
+        if (modelName.includes('embedding')) rpmLimit = 90;
+        else if (modelName.includes('gemma')) rpmLimit = 12; // Giảm từ 30 xuống 12 để tránh đụng trần 16K TPM
+        else if (modelName === 'gemini-3.5-flash-lite' || modelName === 'gemini-3.1-flash-lite') rpmLimit = 15;
         else if (modelName === 'gemini-2.5-flash-lite') rpmLimit = 10;
-        else rpmLimit = 5; // Cho 3-flash, 2.5-flash, 3.5-flash
+        else rpmLimit = 5; // Cho gemini-3.8-flash, 3.6-flash, 3-flash
 
         const minIntervalMs = (60000 / rpmLimit) + 100; // Cộng bù 100ms an toàn
         const now = Date.now();
