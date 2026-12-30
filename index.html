@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Lướt Studio – Tham khảo Tin tức & Ý tưởng Video</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="logoluot.png">
+    
+    <!-- Dùng cdnjs cho Chart.js để đảm bảo tương thích an toàn nhất -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script></head>
+<body> 
+    
+    <div class="app-layout">
+        <div id="sidebar-overlay" class="mobile-overlay"></div>
+ 
+        <aside class="sidebar-left" id="app-sidebar">
+            <div class="logo-container" style="padding-top: 20px;">
+              <img src="logoluot.png" alt="LƯỚT Logo" class="logo" style="cursor: pointer; user-select: none; max-width: 140px; height: auto; display: block; margin-bottom: 6px; border-radius: 12px;" title="Bấm 5 lần để xem số liệu ngầm"> 
+               <span style="font-weight: 500; font-size: 14px; color: var(--md-sys-color-primary); display: block;">Lướt là hiểu</span>
+           </div>
+            <nav class="side-nav">
+                <a href="#" class="nav-item active" id="nav-overview"><span class="material-icons-round">dashboard</span> Tổng quan</a>
+                <a href="#" class="nav-item" id="nav-trends"><span class="material-icons-round">local_fire_department</span> Trends & Ý tưởng</a>
+                <a href="#" class="nav-item" id="nav-briefing"><span class="material-icons-round">feed</span> Tóm tắt 24h</a>
+                <a href="#" class="nav-item" id="nav-timeline"><span class="material-icons-round">timeline</span> Timeline</a>
+                <a href="#" class="nav-item" id="nav-market"><span class="material-icons-round">trending_up</span> Thị trường</a>
+            </nav>
+            <div class="nav-footer">
+                <p>Lướt Studio • Bản tham khảo cá nhân</p>
+                <p style="font-size: 11px; margin-top: 6px; line-height: 1.4;">Tổng hợp tự động phục vụ nghiên cứu chủ đề, không phải cơ quan báo chí.</p>
+            </div>
+        </aside>
+ 
+        <div class="main-wrapper">
+            <header class="app-header">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <button id="mobile-menu-btn" class="icon-btn mobile-only"><span class="material-icons-round">menu</span></button>
+                </div>
+ 
+                <div class="header-actions">
+                    <button id="mobile-search-btn" class="icon-btn mobile-only"><span class="material-icons-round">search</span></button>
+                    <div class="search-box" id="header-search-box">
+                        <span class="material-icons-round">search</span>
+                        <input type="text" id="search-input" placeholder="Tìm kiếm...">
+                    </div>
+                </div>
+            </header>
+ 
+            <main class="dashboard-content">
+                
+                <!-- VIEW 1: TỔNG QUAN -->
+                <div id="view-overview" class="view-section active">
+                    <div class="mobile-tab-toggle mobile-only">
+                        <button class="active" id="tab-news">Tin tức</button>
+                        <button id="tab-social">Mạng xã hội</button>
+                    </div>
+ 
+                    <div class="content-grid">
+                        <section class="feed-section" id="feed-section">
+                         <div class="section-header" style="justify-content: space-between;">
+                                <h2 class="section-title"><span class="material-icons-round">article</span> BẢN TIN NỔI BẬT</h2>
+                                <button id="view-all-news-btn" data-view-all="false" style="background: rgba(59, 130, 246, 0.1); border: none; color: var(--md-sys-color-primary); cursor: pointer; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 16px; display: flex; align-items: center; gap: 4px; transition: background 0.2s;">
+                                    Xem tất cả <span class="material-icons-round" style="font-size: 16px;">arrow_forward</span>
+                                </button>
+                            </div>
+                            <div id="domain-filter-bar" style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px;">
+                                <button class="domain-btn active" data-domain="all">Tất cả</button>
+                                <button class="domain-btn" data-domain="economy">💰 Kinh tế</button>
+                                <button class="domain-btn" data-domain="politics">🏛️ Chính trị</button>
+                                <button class="domain-btn" data-domain="security">🛡️ An ninh</button>
+                                <button class="domain-btn" data-domain="science">🔬 Khoa học</button>
+                                <button class="domain-btn" data-domain="tech">🤖 Công nghệ</button>
+                                <button class="domain-btn" data-domain="geography">🌍 Địa lý & Môi trường</button>
+                            </div>
+                            <div id="news-container"></div>
+                        </section>
+                        
+                        <aside class="sidebar-right" id="social-section">
+                            <div class="widget">
+                                <div class="section-header">
+                                    <h2 class="section-title" style="color: #3b82f6;"><span class="material-icons-round">forum</span> DIỄN BIẾN MẠNG XÃ HỘI</h2>
+                                </div>
+                                <div id="social-container" class="widget-content">
+                                    <div class="skeleton skeleton-text"></div>
+                                    <div class="skeleton skeleton-text"></div>
+                                </div>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+ 
+                <!-- VIEW 2: BRIEFING -->
+                <div id="view-briefing" class="view-section" style="display: none;">
+                    <div class="widget">
+                        <div class="section-header">
+                            <h2 class="section-title" style="color: var(--md-sys-color-ai); font-size: 18px;"><span class="material-icons-round">smart_toy</span> BẢN TIN 24H</h2>
+                        </div>
+                        
+                        <!-- Khung hiển thị nội dung bản tin -->
+                        <div id="briefing-container" class="widget-content" style="font-size: 16px; line-height: 1.8;">
+                            <div class="skeleton skeleton-text"></div>
+                            <div class="skeleton skeleton-text"></div>
+                        </div>
+
+                        <!-- [MỚI] Khu vực hiển thị nút xem bản tin 6 ngày trước -->
+                        <div id="briefing-history-wrapper" style="display: none; margin-top: 24px; padding-top: 20px; border-top: 1px dashed var(--md-sys-color-outline);">
+                            <div style="font-size: 12px; font-weight: bold; color: var(--md-sys-color-on-surface); opacity: 0.6; margin-bottom: 12px; text-transform: uppercase;">
+                                Xem lại bản tin các ngày trước
+                            </div>
+                            <!-- Vùng chứa các nút (cuộn ngang trên Mobile) -->
+                            <div id="briefing-history-buttons" style="display: flex; gap: 10px; overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; -ms-overflow-style: none;">
+                                <!-- Nút sẽ được render bằng JS -->
+                            </div>
+                            <!-- Ẩn thanh cuộn webkit -->
+                            <style>#briefing-history-buttons::-webkit-scrollbar { display: none; }</style>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- VIEW 4: TIMELINE -->
+                <div id="view-timeline" class="view-section" style="display: none;">
+                    <div class="section-header">
+                        <h2 class="section-title" style="color: #10b981; font-size: 18px;">
+                            <span class="material-icons-round">history_edu</span> DÒNG CHẢY SỰ KIỆN NỔI BẬT
+                        </h2>
+                    </div>
+                    <p style="font-size: 14px; opacity: 0.7; margin-bottom: 20px;">
+                        Theo dõi các diễn biến liên tục của những chủ đề nóng nhất đang được báo chí cập nhật.
+                    </p>
+                    <div id="timeline-page-container">
+                        <div class="skeleton skeleton-card"></div>
+                    </div>
+                </div>
+ 
+                <!-- VIEW 3: MARKET -->
+                <div id="view-market" class="view-section" style="display: none;">
+                    <div class="widget">
+                        <div class="section-header">
+                            <h2 class="section-title" style="color: #f59e0b; font-size: 18px;"><span class="material-icons-round">insights</span> THỊ TRƯỜNG HÔM NAY</h2>
+                        </div>
+                        <div id="market-container" class="widget-content" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+                            <div class="skeleton skeleton-text" style="height: 40px;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VIEW 5: TRENDS & Ý TƯỞNG VIDEO -->
+                <div id="view-trends" class="view-section" style="display: none;">
+                    <div class="widget" style="margin-bottom: 24px;">
+                        <div class="section-header">
+                            <h2 class="section-title" style="color: #f97316; font-size: 18px;">
+                                <span class="material-icons-round">movie_creation</span> GỢI Ý CHỦ ĐỀ VIDEO TỪ TREND HOT
+                            </h2>
+                        </div>
+                        <p style="font-size: 13px; opacity: 0.75; margin-bottom: 16px;">
+                            Góc khai thác kiến thức (Khoa học, Địa lý, Kinh tế, Công nghệ) được AI gợi ý từ các sự kiện nóng nhất thời gian qua.
+                        </p>
+                        <div id="video-ideas-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px;">
+                            <div class="skeleton skeleton-card"></div>
+                        </div>
+                    </div>
+
+                    <div class="widget">
+                        <div class="section-header">
+                            <h2 class="section-title" style="color: var(--md-sys-color-primary); font-size: 18px;">
+                                <span class="material-icons-round">local_fire_department</span> TOP CHỦ ĐỀ HOT NHẤT THỜI GIAN QUA
+                            </h2>
+                        </div>
+                        <p style="font-size: 13px; opacity: 0.75; margin-bottom: 16px;">
+                            Xếp hạng theo độ phủ nguồn tin và tần suất cập nhật diễn biến. Bấm vào từng thẻ để xem phân tích chi tiết.
+                        </p>
+                        <div id="hot-topics-list">
+                            <div class="skeleton skeleton-card"></div>
+                        </div>
+                    </div>
+                </div>
+                
+            </main>
+        </div>
+    </div>
+ 
+    <!-- MODAL TÌNH BÁO CHI TIẾT -->
+    <div id="intelligence-modal" class="modal-overlay">
+        <div class="modal-dialog">
+            <div class="modal-header" style="flex-direction: column;"> 
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; width: 100%;">
+                    <h2 id="modal-title" class="modal-title">Đang tải...</h2>
+                    <button class="close-btn close-modal-action"><span class="material-icons-round">close</span></button>
+                </div>
+                <div id="modal-reliability" style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px;"></div>
+                <div id="modal-mini-timeline" style="width: 100%; margin-top: 16px; display: none;"></div>
+            </div>
+            <div class="modal-body" id="modal-body"></div>
+            <div class="modal-footer">
+                <button id="toggle-sources-btn" style="background: none; border: none; color: var(--md-sys-color-primary); cursor: pointer; font-weight: bold; display: flex; align-items: center; gap: 4px; padding: 4px 0;">
+                    <span class="material-icons-round" id="toggle-sources-icon">visibility</span> 
+                    <span id="toggle-sources-text">Xem các nguồn báo chí</span>
+                </button>
+                <div id="modal-sources" style="display:none; flex-wrap:wrap; gap: 8px; margin-top: 12px;"></div>
+            </div>
+        </div>
+    </div>
+ 
+    <!-- MODAL ADMIN ẨN -->
+    <div id="admin-modal" class="modal-overlay">
+        <div class="modal-dialog" style="max-width: 900px; height: auto;">
+            <div class="modal-header" style="border-bottom: none; padding-bottom: 0;">
+                <h2 class="modal-title" style="color: #10b981;"><span class="material-icons-round">admin_panel_settings</span> System Stats</h2>
+                <button class="close-btn close-admin-action"><span class="material-icons-round">close</span></button>
+            </div>
+            <div class="modal-body" style="text-align: center; padding: 24px;">
+                <p style="font-size: 14px; opacity: 0.7;">Đang tải số liệu hệ thống...</p>
+            </div>
+        </div>
+    </div>
+ 
+    <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
