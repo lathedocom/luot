@@ -16,7 +16,7 @@ function getNextGoogleModel(taskName, currentModel) {
         if (currentModel === configModels.LAYER2_MODEL_PRIMARY) return configModels.LAYER2_MODEL_FALLBACK_1;
         return null;
     }
-    if (['DAILY_BRIEFING', 'MONTHLY_REPORT'].includes(taskName)) {
+    if (['DAILY_BRIEFING', 'MONTHLY_REPORT', 'TRENDS_IDEAS'].includes(taskName)) {
         if (currentModel === configModels.LAYER3_MODEL_PREMIUM) return configModels.LAYER3_MODEL_FALLBACK_1;
         if (currentModel === configModels.LAYER3_MODEL_FALLBACK_1) return configModels.LAYER3_MODEL_FALLBACK_2;
         return null;
@@ -25,7 +25,7 @@ function getNextGoogleModel(taskName, currentModel) {
 }
 
 function getExternalFallback(taskName) {
-    if (['DEEP_ANALYSIS', 'STORY_MATCHING', 'MATCH_TIMELINE', 'WEEKLY_REPORT', 'DAILY_BRIEFING', 'MONTHLY_REPORT'].includes(taskName)) {
+    if (['DEEP_ANALYSIS', 'STORY_MATCHING', 'MATCH_TIMELINE', 'WEEKLY_REPORT', 'DAILY_BRIEFING', 'MONTHLY_REPORT', 'TRENDS_IDEAS'].includes(taskName)) {
         return configModels.LAYER3_MODEL_FALLBACK_EXTERNAL || configModels.LAYER2_MODEL_FALLBACK_EXTERNAL || 'openai/gpt-oss-120b';
     }
     return configModels.LAYER1_MODEL_FALLBACK_EXTERNAL || 'openai/gpt-oss-20b';
