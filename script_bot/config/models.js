@@ -11,10 +11,10 @@ module.exports = {
     LAYER2_MODEL_FALLBACK_1: 'gemini-3.1-flash-lite',     
     LAYER2_MODEL_FALLBACK_EXTERNAL: 'openai/gpt-oss-120b',
     
-    // --- TẦNG 3: Báo cáo & Phân tích cao cấp ---
-    LAYER3_MODEL_PREMIUM: 'gemini-3.7-flash',             
+    // --- TẦNG 3: Báo cáo & Phân tích cao cấp (Tổng 60 RPD / 1 Key) ---
+    LAYER3_MODEL_PREMIUM: 'gemini-3.8-flash',             
     LAYER3_MODEL_FALLBACK_1: 'gemini-3.6-flash',          
-    LAYER3_MODEL_FALLBACK_2: 'gemini-3.5-flash',          
+    LAYER3_MODEL_FALLBACK_2: 'gemini-3-flash',          
     LAYER3_MODEL_FALLBACK_EXTERNAL: 'openai/gpt-oss-120b',
     
     // --- TẦNG 0: Embedding ---
