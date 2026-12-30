@@ -1,0 +1,1612 @@
+[
+  {
+    "timestamp": "2026-12-30T09:00:42.297Z",
+    "model": "gemini-embedding-2",
+    "provider": "google",
+    "task": "BATCH_EMBEDDING",
+    "promptTokens": 1872,
+    "completionTokens": 0,
+    "latency": 691,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:01:21.721Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 596,
+    "completionTokens": 1308,
+    "latency": 39010,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:01:23.823Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 2100,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:01:43.290Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "googleBackup",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1005,
+    "completionTokens": 696,
+    "latency": 17466,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:01:48.858Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 234,
+    "completionTokens": 53,
+    "latency": 556,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:01:49.316Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 252,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:01:51.565Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 246,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:01:53.847Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 282,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:01:57.491Z",
+    "model": "gemma-4-31b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 1643,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:02:28.947Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 29455,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:02:42.171Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 11220,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:02:45.280Z",
+    "model": "openai/gpt-oss-20b",
+    "provider": "groq",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 593,
+    "completionTokens": 148,
+    "latency": 1107,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:02:55.618Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1003,
+    "completionTokens": 566,
+    "latency": 10337,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:03:05.611Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 399,
+    "completionTokens": 42,
+    "latency": 4982,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:03:05.839Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 155,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:03:08.039Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 197,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:03:10.210Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 170,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:03:31.877Z",
+    "model": "gemma-4-31b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 19668,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:03:34.477Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 597,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:04:25.428Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 578,
+    "completionTokens": 549,
+    "latency": 48949,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:04:37.693Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 301,
+    "completionTokens": 35,
+    "latency": 7070,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:04:37.910Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 199,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:04:40.159Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 247,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:04:42.368Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 209,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:04:53.498Z",
+    "model": "gemma-4-31b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 9130,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:04:55.645Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 144,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:05:37.700Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 589,
+    "completionTokens": 603,
+    "latency": 40055,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:05:46.150Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 377,
+    "completionTokens": 50,
+    "latency": 3437,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:06:12.671Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 609,
+    "completionTokens": 836,
+    "latency": 26500,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:06:19.450Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 6778,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:06:27.224Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "googleBackup",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1018,
+    "completionTokens": 641,
+    "latency": 5772,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:06:37.437Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 332,
+    "completionTokens": 37,
+    "latency": 5200,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:07:09.212Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 612,
+    "completionTokens": 1102,
+    "latency": 31755,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:07:15.943Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1022,
+    "completionTokens": 634,
+    "latency": 6730,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:07:24.906Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 555,
+    "completionTokens": 59,
+    "latency": 3952,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:00.486Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 588,
+    "completionTokens": 1029,
+    "latency": 35560,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:09.190Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 251,
+    "completionTokens": 44,
+    "latency": 3691,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:09.420Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 211,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:11.582Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 159,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:13.763Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 180,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:15.954Z",
+    "model": "gemma-4-31b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 191,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:18.080Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 126,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:24.105Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 4024,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:28.356Z",
+    "model": "openai/gpt-oss-20b",
+    "provider": "groq",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 597,
+    "completionTokens": 157,
+    "latency": 2249,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:35.573Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 365,
+    "completionTokens": 44,
+    "latency": 2206,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:35.751Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 158,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:08:37.917Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 163,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:09:12.015Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 624,
+    "completionTokens": 1084,
+    "latency": 32097,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:09:14.124Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1034,
+    "completionTokens": 628,
+    "latency": 2108,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:09:24.889Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 5755,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:09:39.859Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "googleBackup",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 290,
+    "completionTokens": 55,
+    "latency": 12967,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:10:05.766Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 604,
+    "completionTokens": 783,
+    "latency": 25888,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:10:11.556Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 525,
+    "completionTokens": 46,
+    "latency": 778,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:10:12.020Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 407,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:10:14.548Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 465,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:10:48.732Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 607,
+    "completionTokens": 1206,
+    "latency": 32184,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:10:49.305Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 571,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:11:08.014Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "googleBackup",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1017,
+    "completionTokens": 620,
+    "latency": 16707,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:11:18.054Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 307,
+    "completionTokens": 65,
+    "latency": 5028,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:11:18.268Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 194,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:11:20.467Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 197,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:11:22.642Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 174,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:12:00.058Z",
+    "model": "gemma-4-31b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 35415,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:12:15.151Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 13091,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:12:54.824Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 37671,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:12:58.299Z",
+    "model": "openai/gpt-oss-20b",
+    "provider": "groq",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 597,
+    "completionTokens": 148,
+    "latency": 1472,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:13:00.363Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1006,
+    "completionTokens": 627,
+    "latency": 2064,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:13:11.976Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 6603,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:13:29.724Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "googleBackup",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 332,
+    "completionTokens": 45,
+    "latency": 15746,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:13:29.883Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 140,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:13:32.056Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 170,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:14:13.080Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 604,
+    "completionTokens": 1373,
+    "latency": 39024,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:14:18.816Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 224,
+    "completionTokens": 53,
+    "latency": 726,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:14:58.563Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 589,
+    "completionTokens": 1426,
+    "latency": 39727,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:15:01.314Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 2750,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:15:13.160Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "googleBackup",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 999,
+    "completionTokens": 658,
+    "latency": 9845,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:15:23.288Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 5117,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:15:35.676Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "googleBackup",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 296,
+    "completionTokens": 45,
+    "latency": 10386,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:16:23.042Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 611,
+    "completionTokens": 1590,
+    "latency": 47345,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:16:24.992Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1021,
+    "completionTokens": 564,
+    "latency": 1950,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:16:43.148Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 272,
+    "completionTokens": 47,
+    "latency": 13144,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:17:17.148Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 601,
+    "completionTokens": 1157,
+    "latency": 33981,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:17:19.181Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1011,
+    "completionTokens": 583,
+    "latency": 2032,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:17:32.718Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 367,
+    "completionTokens": 42,
+    "latency": 8527,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:18:03.713Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 610,
+    "completionTokens": 1059,
+    "latency": 30976,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:18:07.576Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1020,
+    "completionTokens": 515,
+    "latency": 3862,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:18:17.453Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 299,
+    "completionTokens": 55,
+    "latency": 4865,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:18:17.636Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 163,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:18:19.797Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 158,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:18:54.202Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 590,
+    "completionTokens": 1146,
+    "latency": 32404,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:18:56.073Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1000,
+    "completionTokens": 446,
+    "latency": 1871,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:07.606Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 379,
+    "completionTokens": 46,
+    "latency": 6522,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:07.766Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 140,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:09.933Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 164,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:12.117Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 183,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:14.290Z",
+    "model": "gemma-4-31b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 173,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:34.396Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 18105,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:36.576Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 178,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:39.828Z",
+    "model": "openai/gpt-oss-20b",
+    "provider": "groq",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 593,
+    "completionTokens": 134,
+    "latency": 1250,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:44.532Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1002,
+    "completionTokens": 607,
+    "latency": 4703,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:52.882Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 633,
+    "completionTokens": 53,
+    "latency": 3340,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:53.040Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 139,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:19:55.213Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 172,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:20:28.621Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 602,
+    "completionTokens": 1017,
+    "latency": 31407,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:20:34.578Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 372,
+    "completionTokens": 48,
+    "latency": 945,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:20:34.798Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 200,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:20:37.029Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 228,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:20:39.190Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 160,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:20:57.543Z",
+    "model": "gemma-4-31b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 16353,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:20:59.666Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 120,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:21:06.345Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 4679,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:21:09.906Z",
+    "model": "openai/gpt-oss-20b",
+    "provider": "groq",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 587,
+    "completionTokens": 134,
+    "latency": 1559,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:21:14.609Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 996,
+    "completionTokens": 515,
+    "latency": 4702,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:21:24.648Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 483,
+    "completionTokens": 63,
+    "latency": 5027,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:21:24.868Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 200,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:22:02.626Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 586,
+    "completionTokens": 1307,
+    "latency": 35756,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:22:03.264Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 637,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:22:16.652Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "googleBackup",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 996,
+    "completionTokens": 508,
+    "latency": 11387,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:22:27.496Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 282,
+    "completionTokens": 48,
+    "latency": 5833,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:22:27.699Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 184,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:22:29.897Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 196,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:23:23.266Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 599,
+    "completionTokens": 1954,
+    "latency": 51369,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:23:30.007Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 294,
+    "completionTokens": 43,
+    "latency": 1728,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:23:30.266Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 238,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:23:32.479Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 211,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:23:34.656Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 175,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:24:16.126Z",
+    "model": "gemma-4-31b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 608,
+    "completionTokens": 844,
+    "latency": 39470,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:24:22.770Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 290,
+    "completionTokens": 44,
+    "latency": 1631,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:24:22.946Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 157,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:24:25.188Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 239,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:25:03.002Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 605,
+    "completionTokens": 1300,
+    "latency": 35814,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:25:06.869Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1015,
+    "completionTokens": 635,
+    "latency": 3866,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:25:18.045Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 214,
+    "completionTokens": 42,
+    "latency": 6163,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:26:17.369Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 614,
+    "completionTokens": 2382,
+    "latency": 59304,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:26:22.586Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 185,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:26:24.796Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 208,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:26:50.921Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 606,
+    "completionTokens": 813,
+    "latency": 24125,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:26:56.450Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 516,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:27:08.525Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "googleBackup",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 181,
+    "completionTokens": 41,
+    "latency": 10072,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:27:08.742Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 197,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:27:10.984Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 240,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:27:13.172Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 186,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:27:15.472Z",
+    "model": "gemma-4-31b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 300,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:28:21.990Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 593,
+    "completionTokens": 802,
+    "latency": 64519,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:28:27.724Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 295,
+    "completionTokens": 44,
+    "latency": 721,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:29:13.357Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 591,
+    "completionTokens": 1765,
+    "latency": 45614,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:29:17.656Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "DEEP_ANALYSIS",
+    "promptTokens": 1000,
+    "completionTokens": 600,
+    "latency": 4298,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:29:26.345Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 226,
+    "completionTokens": 52,
+    "latency": 3678,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:29:26.550Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 184,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:30:04.722Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 633,
+    "completionTokens": 1371,
+    "latency": 36170,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:30:10.220Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 464,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:30:12.660Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 437,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:30:15.164Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 503,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:30:34.143Z",
+    "model": "gemma-4-31b-it",
+    "provider": "google",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 16979,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:30:55.084Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 18937,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:31:00.987Z",
+    "model": "gemma-4-31b-it",
+    "provider": "googleBackup2",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "latency": 3901,
+    "status": "FAILED_RETRY"
+  },
+  {
+    "timestamp": "2026-12-30T09:31:04.556Z",
+    "model": "openai/gpt-oss-20b",
+    "provider": "groq",
+    "task": "EXTRACT_METADATA",
+    "promptTokens": 631,
+    "completionTokens": 180,
+    "latency": 1566,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:31:10.180Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "MATCH_TIMELINE",
+    "promptTokens": 350,
+    "completionTokens": 63,
+    "latency": 615,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:31:48.033Z",
+    "model": "gemma-4-26b-a4b-it",
+    "provider": "google",
+    "task": "SHORT_SUMMARY",
+    "promptTokens": 157,
+    "completionTokens": 670,
+    "latency": 16353,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:35:27.404Z",
+    "model": "gemini-3.7-flash",
+    "provider": "google",
+    "task": "DAILY_BRIEFING",
+    "promptTokens": 1968,
+    "completionTokens": 788,
+    "latency": 150062,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-30T09:35:35.065Z",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "google",
+    "task": "WEEKLY_REPORT",
+    "promptTokens": 946,
+    "completionTokens": 1423,
+    "latency": 7530,
+    "status": "SUCCESS"
+  }
+]
