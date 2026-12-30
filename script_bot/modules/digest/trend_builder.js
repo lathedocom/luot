@@ -81,7 +81,7 @@ LỆNH TUYỆT ĐỐI: CHỈ trả về JSON hợp lệ theo đúng mẫu sau, k
     let videoSuggestions = [];
     try {
         logger.info('[Trend Engine] Đang tổng hợp gợi ý chủ đề video từ các trend nóng nhất...');
-        const aiRes = await gateway.executeTask('WEEKLY_REPORT', prompt);
+        const aiRes = await gateway.executeTask('TRENDS_IDEAS', prompt);
         if (aiRes && Array.isArray(aiRes.video_suggestions)) {
             videoSuggestions = aiRes.video_suggestions;
         }
