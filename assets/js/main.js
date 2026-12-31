@@ -164,6 +164,7 @@ function initDomainFilter() {
         security: ['military', 'conflict', 'security'],
         science: ['science', 'health', 'research'],
         tech: ['tech', 'technology', 'ai', 'cybersecurity', 'startups'],
+        life: ['society', 'life', 'consumer', 'education', 'health'],
         geography: ['environment', 'climate', 'culture', 'history']
     };
 
