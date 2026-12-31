@@ -8,19 +8,19 @@ function buildDigest(allTopics, { limitPerRegion = 7, windowMs = 48 * 60 * 60 * 
     });
 
     const buckets = { vietnam: [], asia: [], global: [] };
-    const ASIA_REGIONS = ['china', 'asean', 'asia'];
+    const VN_CODES = ['VN', 'VIETNAM'];
+    const ASIA_CODES = ['CN', 'JP', 'KR', 'IN', 'SG', 'TH', 'MY', 'ID', 'PH', 'MM', 'LA', 'KH', 'BN', 'TL', 'HK', 'TW', 'CHINA', 'ASEAN', 'ASIA'];
 
     recentTopics.forEach(t => {
-        const regions = t.regions || [];
-        if (regions.includes('vietnam')) {
+        const regionsUpper = (t.regions || []).map(r => String(r).toUpperCase());
+        if (regionsUpper.some(r => VN_CODES.includes(r))) {
             buckets.vietnam.push(t);
-        } else if (regions.some(r => ASIA_REGIONS.includes(r))) {
+        } else if (regionsUpper.some(r => ASIA_CODES.includes(r))) {
             buckets.asia.push(t);
         } else {
             buckets.global.push(t);
         }
     });
-
     const mapLightweight = (t) => ({
         event_key: t.event_key,
         title: t.title || t.cluster_title,
