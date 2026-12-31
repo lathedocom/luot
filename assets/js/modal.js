@@ -41,7 +41,7 @@ export function initModalEvents() {
 
 export function openQuickBriefsModal(quickItems, regionLabel) {
     const modalTitle = document.getElementById('modal-title');
-    if (modalTitle) modalTitle.textContent = `Điểm tin nhanh - ${regionLabel}`;
+    if (modalTitle) modalTitle.textContent = `Ghi chú nhanh - ${regionLabel}`;
     
     const reliabilityContainer = document.getElementById('modal-reliability');
     if (reliabilityContainer) reliabilityContainer.innerHTML = ''; 
