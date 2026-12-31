@@ -38,15 +38,21 @@
  
         <div class="main-wrapper">
             <header class="app-header">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                    <button id="mobile-menu-btn" class="icon-btn mobile-only"><span class="material-icons-round">menu</span></button>
+                <div class="header-brand mobile-only">
+                    <img src="logoluot.png" alt="Lướt" class="logo mobile-brand-logo" title="Bấm 5 lần để xem số liệu ngầm">
+                    <span class="mobile-brand-title">Lướt Studio</span>
                 </div>
  
                 <div class="header-actions">
-                    <button id="mobile-search-btn" class="icon-btn mobile-only"><span class="material-icons-round">search</span></button>
+                    <button id="theme-toggle-btn" class="icon-btn" title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện">
+                        <span class="material-icons-round" id="theme-toggle-icon">light_mode</span>
+                    </button>
+                    <button id="mobile-search-btn" class="icon-btn mobile-only" title="Tìm kiếm" aria-label="Tìm kiếm">
+                        <span class="material-icons-round">search</span>
+                    </button>
                     <div class="search-box" id="header-search-box">
                         <span class="material-icons-round">search</span>
-                        <input type="text" id="search-input" placeholder="Tìm kiếm...">
+                        <input type="text" id="search-input" placeholder="Tìm chủ đề, từ khóa...">
                     </div>
                 </div>
             </header>
@@ -68,15 +74,15 @@
                                     Xem tất cả <span class="material-icons-round" style="font-size: 16px;">arrow_forward</span>
                                 </button>
                             </div>
-                            <div id="domain-filter-bar" style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px;">
-                                <button class="domain-btn active" data-domain="all">Tất cả</button>
-                                <button class="domain-btn" data-domain="economy">💰 Kinh tế</button>
-                                <button class="domain-btn" data-domain="politics">🏛️ Chính trị</button>
-                                <button class="domain-btn" data-domain="security">🛡️ An ninh</button>
-                                <button class="domain-btn" data-domain="science">🔬 Khoa học</button>
-                                <button class="domain-btn" data-domain="tech">🤖 Công nghệ</button>
-                                <button class="domain-btn" data-domain="life">🏠 Sinh hoạt & Đời sống</button>
-                                <button class="domain-btn" data-domain="geography">🌍 Địa lý & Môi trường</button>
+                            <div id="domain-filter-bar" class="domain-filter-scroll">
+                                <button class="domain-btn active" data-domain="all"><span class="material-icons-round">apps</span><span>Tất cả</span></button>
+                                <button class="domain-btn" data-domain="economy"><span class="material-icons-round">payments</span><span>Kinh tế</span></button>
+                                <button class="domain-btn" data-domain="politics"><span class="material-icons-round">account_balance</span><span>Chính trị</span></button>
+                                <button class="domain-btn" data-domain="security"><span class="material-icons-round">shield</span><span>An ninh</span></button>
+                                <button class="domain-btn" data-domain="science"><span class="material-icons-round">science</span><span>Khoa học</span></button>
+                                <button class="domain-btn" data-domain="tech"><span class="material-icons-round">memory</span><span>Công nghệ</span></button>
+                                <button class="domain-btn" data-domain="life"><span class="material-icons-round">home</span><span>Sinh hoạt</span></button>
+                                <button class="domain-btn" data-domain="geography"><span class="material-icons-round">public</span><span>Địa lý</span></button>
                             </div>
                             <div id="news-container"></div>
                         </section>
@@ -184,9 +190,33 @@
                 
             </main>
         </div>
+
+        <!-- THANH ĐIỀU HƯỚNG ICON-DRIVEN CHO MOBILE -->
+        <nav class="mobile-bottom-nav mobile-only" aria-label="Điều hướng chính">
+            <button class="bottom-nav-item active" data-tab="overview">
+                <span class="material-icons-round">dashboard</span>
+                <span>Tổng quan</span>
+            </button>
+            <button class="bottom-nav-item" data-tab="trends">
+                <span class="material-icons-round">local_fire_department</span>
+                <span>Trends</span>
+            </button>
+            <button class="bottom-nav-item" data-tab="briefing">
+                <span class="material-icons-round">feed</span>
+                <span>24h</span>
+            </button>
+            <button class="bottom-nav-item" data-tab="timeline">
+                <span class="material-icons-round">timeline</span>
+                <span>Dòng tin</span>
+            </button>
+            <button class="bottom-nav-item" data-tab="market">
+                <span class="material-icons-round">trending_up</span>
+                <span>Thị trường</span>
+            </button>
+        </nav>
     </div>
  
-    <!-- MODAL TÌNH BÁO CHI TIẾT -->
+    <!-- MODAL CHI TIẾT -->
     <div id="intelligence-modal" class="modal-overlay">
         <div class="modal-dialog">
             <div class="modal-header" style="flex-direction: column;"> 
