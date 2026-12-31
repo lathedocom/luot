@@ -4,11 +4,12 @@ import { getGlobalNewsData } from './api.js';
 import { openModal } from './modal.js';
 
 const DOMAIN_META = {
-    economy: { label: '💰 Kinh tế', color: '#f59e0b' },
+    economy: { label: '💰 Kinh tế & Tài chính', color: '#f59e0b' },
     politics: { label: '🏛️ Chính trị', color: '#6366f1' },
-    security: { label: '🛡️ An ninh', color: '#ef4444' },
+    security: { label: '🛡️ An ninh & Quân sự', color: '#ef4444' },
     science: { label: '🔬 Khoa học', color: '#10b981' },
-    tech: { label: '🤖 Công nghệ', color: '#8b5cf6' },
+    tech: { label: '🤖 Công nghệ & AI', color: '#8b5cf6' },
+    life: { label: '🏠 Sinh hoạt & Đời sống', color: '#ec4899' },
     geography: { label: '🌍 Địa lý & Môi trường', color: '#06b6d4' },
     general: { label: '📌 Tổng hợp', color: '#64748b' }
 };
@@ -38,7 +39,7 @@ export function renderTrendsHub(trendsHub = {}) {
     const hotTopics = trendsHub.hot_topics || [];
     const suggestions = trendsHub.video_suggestions || [];
 
-    // 1. RENDER TOP CHỦ ĐỀ HOT NHẤT THỜI GIAN QUA
+    // 1. TOP CHỦ ĐỀ HOT NHẤT THỜI GIAN QUA
     if (hotTopics.length === 0) {
         hotContainer.innerHTML = '<p style="opacity:0.7;">Chưa có dữ liệu chủ đề nóng.</p>';
     } else {
@@ -47,7 +48,7 @@ export function renderTrendsHub(trendsHub = {}) {
             return `
             <div class="news-card hot-topic-card" data-key="${escapeHtml(item.event_key)}" style="margin-bottom: 12px; border-left: 4px solid ${meta.color};">
                 <div class="news-meta">
-                    <div style="display:flex; gap:8px; align-items:center;">
+                    <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
                         <span style="font-weight:800; color:#f97316;">#${idx + 1}</span>
                         <span class="news-tag" style="background:${meta.color}20; color:${meta.color};">${meta.label}</span>
                     </div>
@@ -67,13 +68,14 @@ export function renderTrendsHub(trendsHub = {}) {
         });
     }
 
-    // 2. RENDER GỢI Ý CHỦ ĐỀ VIDEO TỪ CÁC TREND TRÊN
+    // 2. GỢI Ý CHỦ ĐỀ & NỘI DUNG CHUYÊN SÂU CHO ĐẠI CHÚNG
     if (suggestions.length === 0) {
-        ideaContainer.innerHTML = '<p style="opacity:0.7;">Đang chờ AI tạo gợi ý chủ đề video...</p>';
+        ideaContainer.innerHTML = '<p style="opacity:0.7;">Đang chờ AI tạo gợi ý chủ đề video chuyên sâu...</p>';
     } else {
         ideaContainer.innerHTML = suggestions.map((idea, idx) => {
             const meta = DOMAIN_META[idea.domain] || DOMAIN_META.general;
-            const pointsHtml = (idea.key_points || []).map(p => `<li style="margin-bottom:4px;">${escapeHtml(p)}</li>`).join('');
+            const consequencesHtml = (idea.consequences || [])
+                .map(c => `<li style="margin-bottom:4px;">${escapeHtml(c)}</li>`).join('');
 
             return `
             <div class="news-card" style="margin-bottom: 0; border-top: 4px solid ${meta.color}; cursor: default;">
@@ -82,25 +84,39 @@ export function renderTrendsHub(trendsHub = {}) {
                     <span style="font-size:12px; opacity:0.8;">${escapeHtml(idea.format || 'YouTube / TikTok')}</span>
                 </div>
                 <div style="font-size:12px; opacity:0.7; margin-bottom:6px;">
-                    ↳ Ăn theo trend: <strong>${escapeHtml(idea.based_on_trend || '')}</strong>
+                    ↳ Từ sự kiện hot: <strong>${escapeHtml(idea.based_on_trend || '')}</strong>
                 </div>
-                <h3 style="font-size:17px; color:var(--md-sys-color-primary);">${escapeHtml(idea.video_title)}</h3>
+                <h3 style="font-size:17px; color:var(--md-sys-color-primary); margin-bottom:10px;">${escapeHtml(idea.video_title)}</h3>
 
-                <div style="background:rgba(249,115,22,0.08); border-left:3px solid #f97316; padding:10px; border-radius:6px; margin:10px 0; font-size:13px;">
-                    <strong style="color:#f97316;">🎬 Hook 3 giây đầu:</strong> "${escapeHtml(idea.hook_3s || '')}"
-                </div>
-
-                <div style="font-size:13px; margin-bottom:10px;">
-                    <strong>Dàn ý kiến thức cần giải thích:</strong>
-                    <ul style="padding-left:18px; margin-top:6px; opacity:0.9; line-height:1.5;">${pointsHtml}</ul>
+                <div style="background:rgba(249,115,22,0.08); border-left:3px solid #f97316; padding:10px; border-radius:6px; margin-bottom:12px; font-size:13px; line-height:1.5;">
+                    <strong style="color:#f97316;">🎬 Hook 3 giây:</strong> "${escapeHtml(idea.hook_3s || '')}"
                 </div>
 
-                <div style="font-size:12px; opacity:0.8; margin-bottom:12px;">
-                    <strong>🖼️ Gợi ý hình ảnh/đồ họa:</strong> ${escapeHtml(idea.visual_cues || '')}
+                <div style="font-size:13px; line-height:1.55; display:flex; flex-direction:column; gap:10px; margin-bottom:14px;">
+                    <div>
+                        <strong style="color:#3b82f6;">📘 Khái niệm & Bản chất:</strong><br>
+                        <span style="opacity:0.9;">${escapeHtml(idea.concept_simple || '')}</span>
+                    </div>
+                    <div>
+                        <strong style="color:#10b981;">⚙️ Ứng dụng / Bối cảnh:</strong><br>
+                        <span style="opacity:0.9;">${escapeHtml(idea.application_or_context || '')}</span>
+                    </div>
+                    <div>
+                        <strong style="color:#f59e0b;">🎯 Tác động đến đại đa số:</strong><br>
+                        <span style="opacity:0.9;">${escapeHtml(idea.direct_impact || '')}</span>
+                    </div>
+                    ${consequencesHtml ? `
+                    <div>
+                        <strong style="color:#ef4444;">⏩ Hệ quả ngắn & dài hạn:</strong>
+                        <ul style="padding-left:18px; margin-top:4px; opacity:0.9;">${consequencesHtml}</ul>
+                    </div>` : ''}
+                    <div style="font-size:12px; opacity:0.75;">
+                        <strong>🖼️ Hình ảnh minh họa:</strong> ${escapeHtml(idea.visual_cues || '')}
+                    </div>
                 </div>
 
                 <button class="copy-script-prompt-btn" data-idx="${idx}" style="margin-top:auto; width:100%; justify-content:center; background:var(--md-sys-color-primary); color:#fff; border:none; padding:10px; border-radius:8px; font-size:13px; font-weight:600; cursor:pointer; display:flex; align-items:center; gap:6px;">
-                    <span class="material-icons-round" style="font-size:16px;">content_copy</span> Copy Prompt viết kịch bản chi tiết
+                    <span class="material-icons-round" style="font-size:16px;">content_copy</span> Copy Prompt viết kịch bản chuyên sâu
                 </button>
             </div>`;
         }).join('');
@@ -108,19 +124,22 @@ export function renderTrendsHub(trendsHub = {}) {
         ideaContainer.querySelectorAll('.copy-script-prompt-btn').forEach(btn => {
             btn.addEventListener('click', () => {
                 const idea = suggestions[Number(btn.getAttribute('data-idx'))];
-                const scriptPrompt = `Hãy viết kịch bản video ${idea.format} lôi cuốn, dễ hiểu, khách quan và giàu kiến thức cho chủ đề sau:
-- Tiêu đề video: ${idea.video_title}
-- Bối cảnh thời sự liên quan: ${idea.based_on_trend}
-- Câu mở đầu (Hook 3s): ${idea.hook_3s}
-- Các luận điểm chính cần giải thích: ${(idea.key_points || []).join('; ')}
-- Gợi ý hình ảnh minh họa: ${idea.visual_cues}
+                const scriptPrompt = `Hãy viết kịch bản video ${idea.format} dễ hiểu cho ĐẠI ĐA SỐ NGƯỜI XEM (giọng kể tự nhiên, ví dụ gần gũi, không dùng thuật ngữ khó hiểu) dựa trên dàn ý chuyên sâu sau:
+- Tiêu đề: ${idea.video_title}
+- Sự kiện thời sự gốc: ${idea.based_on_trend}
+- Hook 3 giây đầu: ${idea.hook_3s}
+- 1. Khái niệm & Bản chất: ${idea.concept_simple}
+- 2. Ứng dụng / Bối cảnh: ${idea.application_or_context}
+- 3. Tác động trực tiếp đến đời sống: ${idea.direct_impact}
+- 4. Hệ quả ngắn & dài hạn: ${(idea.consequences || []).join(' | ')}
+- Gợi ý hình ảnh/đồ họa: ${idea.visual_cues}
 
-Yêu cầu: Chia kịch bản thành 2 cột [Thời lượng & Hình ảnh minh họa] và [Lời thoại Voice-over tự nhiên]. Tuyệt đối không dùng từ ngữ kích động hay khẳng định cảm tính.`;
+Yêu cầu trình bày: Chia thành bảng 2 cột [Thời lượng & Cảnh quay/Đồ họa] và [Lời thoại Voice-over]. Cuối video có 1 câu hỏi mở để kích thích bình luận. Khách quan, không kích động.`;
 
                 copyTextFallback(scriptPrompt).then(() => {
                     btn.innerHTML = `<span class="material-icons-round" style="font-size:16px;">check</span> Đã copy Prompt kịch bản!`;
                     setTimeout(() => {
-                        btn.innerHTML = `<span class="material-icons-round" style="font-size:16px;">content_copy</span> Copy Prompt viết kịch bản chi tiết`;
+                        btn.innerHTML = `<span class="material-icons-round" style="font-size:16px;">content_copy</span> Copy Prompt viết kịch bản chuyên sâu`;
                     }, 1800);
                 });
             });
