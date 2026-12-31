@@ -164,7 +164,7 @@ Hai sự kiện trên có phải cùng nói về 1 sự việc không? CHỈ TR�
                 }
             }
             
-            const PRIORITY_FIELDS = [ 'money', 'economy', 'finance', 'trade', 'investment', 'tech', 'science', 'politics', 'policy', 'law', 'military', 'environment', 'health', 'energy', 'business', 'diplomacy'];
+            const PRIORITY_FIELDS = [ 'money', 'economy', 'finance', 'trade', 'investment', 'tech', 'science', 'politics', 'policy', 'law', 'military', 'environment', 'health', 'energy', 'business', 'diplomacy', 'society', 'life', 'consumer', 'education'];
             
             const ruleCategories = extractCategories(cluster.combined_text);
             const matchedPriority = ruleCategories.filter(c => PRIORITY_FIELDS.includes(c));
@@ -195,8 +195,8 @@ Hai sự kiện trên có phải cùng nói về 1 sự việc không? CHỈ TR�
             // 1. Nhóm Cường quốc / Điểm nóng (Thêm Ukraine 'UA' vào mảng)
             const MACRO_REGIONS = ['US', 'CN', 'RU', 'UA', 'EU', 'GB', 'JP', 'GLOBAL'];
 
-            // 2. Nhóm Chuyên mục Trọng yếu (Mở rộng thêm Kinh tế, Tài chính, Chính trị, Công nghệ)
-            const CORE_CATEGORIES = ['environment', 'military', 'health', 'economy', 'finance', 'politics', 'tech'];
+            // 2. Nhóm Chuyên mục Trọng yếu (Đủ Kinh tế, Chính trị, Quân sự, Khoa học, Công nghệ, Sinh hoạt)
+            const CORE_CATEGORIES = ['environment', 'military', 'health', 'economy', 'finance', 'politics', 'tech', 'science', 'society', 'life', 'consumer'];
 
             const hasMacroRegion = regionsUpper.some(r => MACRO_REGIONS.includes(r));
             const isCoreCategory = matchedPriority.some(c => CORE_CATEGORIES.includes(c));
