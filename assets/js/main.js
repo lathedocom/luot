@@ -18,6 +18,7 @@ import {
 import { initModalEvents } from './modal.js';
 
 document.addEventListener('DOMContentLoaded', () => {
+    initThemeToggle();
     initMobileMenu();
     initNavigation(); 
     initMobileTabs(); 
@@ -33,35 +34,70 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
+function initThemeToggle() {
+    const saved = localStorage.getItem('luot_theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialTheme = saved || (prefersDark ? 'dark' : 'light');
+
+    const applyTheme = (theme) => {
+        document.documentElement.setAttribute('data-theme', theme);
+        const icon = document.getElementById('theme-toggle-icon');
+        if (icon) icon.textContent = theme === 'dark' ? 'light_mode' : 'dark_mode';
+    };
+
+    applyTheme(initialTheme);
+
+    const btn = document.getElementById('theme-toggle-btn');
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme') || 'light';
+            const next = current === 'dark' ? 'light' : 'dark';
+            localStorage.setItem('luot_theme', next);
+            applyTheme(next);
+        });
+    }
+}
+
+function switchTab(tab) {
+    document.querySelectorAll('.view-section').forEach(el => el.style.display = 'none');
+    document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.bottom-nav-item').forEach(el => el.classList.remove('active'));
+
+    const targetView = document.getElementById(`view-${tab}`);
+    if (targetView) targetView.style.display = 'block';
+
+    const sideBtn = document.getElementById(`nav-${tab}`);
+    if (sideBtn) sideBtn.classList.add('active');
+
+    const bottomBtn = document.querySelector(`.bottom-nav-item[data-tab="${tab}"]`);
+    if (bottomBtn) bottomBtn.classList.add('active');
+
+    const contentArea = document.querySelector('.dashboard-content');
+    if (contentArea) contentArea.scrollTo({ top: 0, behavior: 'smooth' });
+
+    if (tab === 'market') {
+        setTimeout(() => window.dispatchEvent(new Event('resize')), 50);
+    }
+}
+
 function initNavigation() {
     const tabs = ['overview', 'trends', 'briefing', 'timeline', 'market'];
-    
+
     tabs.forEach(tab => {
         const navBtn = document.getElementById(`nav-${tab}`);
         if (navBtn) {
             navBtn.addEventListener('click', (e) => {
                 e.preventDefault();
-                // Ẩn tất cả các view
-                document.querySelectorAll('.view-section').forEach(el => el.style.display = 'none');
-                document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active'));
-                
-                // Hiển thị view được chọn
-                document.getElementById(`view-${tab}`).style.display = 'block';
-                navBtn.classList.add('active');
-                
-                if (tab === 'market') {
-                    setTimeout(() => window.dispatchEvent(new Event('resize')), 50);
-                }
-                
-                // Đóng menu trên Mobile
-                const sidebar = document.getElementById('app-sidebar');
-                const overlay = document.getElementById('sidebar-overlay');
-                if (sidebar.classList.contains('active')) {
-                    sidebar.classList.remove('active');
-                    overlay.classList.remove('active');
-                }
+                switchTab(tab);
             });
         }
+    });
+
+    document.querySelectorAll('.bottom-nav-item').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const tab = btn.getAttribute('data-tab');
+            if (tab) switchTab(tab);
+        });
     });
 }
 
@@ -120,10 +156,7 @@ function initMobileMenu() {
 function forceShowNewsFeed() {
     const overviewBtn = document.getElementById('nav-overview');
     if (overviewBtn && !overviewBtn.classList.contains('active')) {
-        document.querySelectorAll('.view-section').forEach(el => el.style.display = 'none');
-        document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active'));
-        document.getElementById('view-overview').style.display = 'block';
-        overviewBtn.classList.add('active');
+        switchTab('overview');
     }
     const btnNews = document.getElementById('tab-news');
     const btnSocial = document.getElementById('tab-social');
