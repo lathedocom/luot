@@ -9,8 +9,9 @@ function mapDomain(categories = []) {
     if (str.includes('military') || str.includes('conflict') || str.includes('security')) return 'security';
     if (str.includes('politics') || str.includes('diplomacy') || str.includes('policy') || str.includes('law')) return 'politics';
     if (str.includes('economy') || str.includes('finance') || str.includes('trade') || str.includes('money') || str.includes('business') || str.includes('markets')) return 'economy';
-    if (str.includes('science') || str.includes('health') || str.includes('research')) return 'science';
+    if (str.includes('science') || str.includes('research')) return 'science';
     if (str.includes('tech') || str.includes('ai') || str.includes('cybersecurity') || str.includes('startups')) return 'tech';
+    if (str.includes('society') || str.includes('life') || str.includes('consumer') || str.includes('health') || str.includes('education')) return 'life';
     if (str.includes('environment') || str.includes('climate') || str.includes('history') || str.includes('culture')) return 'geography';
     return 'general';
 }
@@ -19,7 +20,7 @@ async function buildTrendsAndVideoIdeas(allTopics = []) {
     const now = Date.now();
     const recentTopics = allTopics.filter(t => (now - (t.last_updated || t.timestamp || 0)) <= SEVEN_DAYS_MS);
 
-    // 1. Xếp hạng các chủ đề hot nhất thời gian qua
+    // 1. Xếp hạng Top 15 chủ đề nóng nhất 7 ngày qua (Cân bằng cả VN, Khu vực & Thế giới)
     const rankedHotTopics = recentTopics.map(t => {
         const sourceCount = (t.sources || []).length;
         const updates = t.update_count || 1;
@@ -53,34 +54,43 @@ async function buildTrendsAndVideoIdeas(allTopics = []) {
         return { updated_at: now, hot_topics: [], video_suggestions: [] };
     }
 
-    // 2. Gọi AI 1 lần duy nhất để sinh gợi ý chủ đề Video từ Top 10 Trend nóng nhất
-    const top10Context = rankedHotTopics.slice(0, 10).map((t, i) =>
-        `${i + 1}. [${t.domain.toUpperCase()}] ${t.title} (Độ nóng: ${t.heat_score}/100, ${t.sources_count} nguồn): ${t.short_summary}`
+    // 2. Gọi AI Tầng 3 (gemini-3.8-flash) 1 lần duy nhất để tạo Dàn ý chuyên sâu cho đại chúng
+    const top12Context = rankedHotTopics.slice(0, 12).map((t, i) =>
+        `${i + 1}. [${t.domain.toUpperCase()} | Vùng: ${(t.regions || []).join(',') || 'GLOBAL'}] ${t.title} (Độ nóng: ${t.heat_score}/100): ${t.short_summary}`
     ).join('\n');
 
-    const prompt = `Dưới đây là danh sách các sự kiện nóng nhất thời gian qua thuộc các mảng Kinh tế, Chính trị, An ninh, Khoa học, Công nghệ, Địa lý:
-${top10Context}
+    const prompt = `Dưới đây là 12 sự kiện/vấn đề nóng nhất tại Việt Nam, Khu vực và Thế giới trong tuần qua:
+${top12Context}
 
-Nhiệm vụ: Dựa trên các sự kiện nóng trên, hãy gợi ý 8 CHỦ ĐỀ LÀM VIDEO YOUTUBE / TIKTOK hấp dẫn, an toàn chính sách (tập trung giải thích kiến thức, cơ chế khoa học, bối cảnh địa lý, lịch sử hoặc tác động kinh tế đời sống; KHÔNG kích động hay bình luận chính trị cực đoan).
+NHIỆM VỤ:
+Từ các sự kiện trên, hãy đề xuất 8 CHỦ ĐỀ LÀM VIDEO CHUYÊN SÂU dành cho ĐẠI ĐA SỐ NGƯỜI XEM (người bình thường không có nền tảng chuyên môn sâu vẫn hiểu ngay và thấy liên quan đến cuộc sống của mình).
+- Ưu tiên phân bổ đều các mảng: Kinh tế/Tài chính/Sinh hoạt, Khoa học/Công nghệ, Địa lý/Chính trị/An ninh.
+- Biến tin thời sự thành kiến thức giải thích (Explainer) an toàn chính sách, khách quan, không kích động.
 
-LỆNH TUYỆT ĐỐI: CHỈ trả về JSON hợp lệ theo đúng mẫu sau, không thêm chữ bên ngoài:
+LỆNH TUYỆT ĐỐI: CHỈ trả về JSON hợp lệ theo đúng cấu trúc sau:
 {
   "video_suggestions": [
     {
       "based_on_trend": "Tên sự kiện gốc đang hot",
-      "domain": "economy | politics | security | science | tech | geography",
-      "video_title": "Tiêu đề video gợi ý thu hút, gây tò mò (Tiếng Việt)",
-      "hook_3s": "Câu mở đầu 3 giây đầu tiên giữ chân người xem",
-      "key_points": ["Ý chính 1 cần giải thích", "Ý chính 2", "Ý chính 3"],
-      "visual_cues": "Gợi ý hình ảnh minh họa (VD: sơ đồ tuyến đường biển, biểu đồ so sánh, mô phỏng 3D...)",
-      "format": "TikTok/Shorts (60s) hoặc YouTube (8-12 phút)"
+      "domain": "economy | politics | security | science | tech | life | geography",
+      "video_title": "Tiêu đề video dễ hiểu, đánh trúng sự tò mò của số đông",
+      "hook_3s": "Câu mở đầu 3 giây đầu tiên kéo người xem ở lại",
+      "concept_simple": "KHÁI NIỆM & BẢN CHẤT: Giải thích vấn đề/công nghệ/chính sách này là gì bằng ngôn ngữ đời thường, dùng ví dụ so sánh quen thuộc (2-3 câu).",
+      "application_or_context": "ỨNG DỤNG / BỐI CẢNH: Nó đang được ứng dụng vào đâu trong thực tế hoặc nguyên nhân sâu xa nào khiến vấn đề này bùng nổ lúc này? (2-3 câu).",
+      "direct_impact": "TÁC ĐỘNG TRỰC TIẾP: Người dân bình thường bị ảnh hưởng gì đến túi tiền, công việc, sức khỏe hoặc sinh hoạt hằng ngày? (2-3 câu).",
+      "consequences": [
+        "Hệ quả ngắn hạn (3-6 tháng tới)",
+        "Hệ quả dài hạn (xu hướng 1-3 năm tới)"
+      ],
+      "visual_cues": "Gợi ý hình ảnh/đồ họa minh họa dễ hình dung cho người xem",
+      "format": "TikTok/Shorts (60-90s) hoặc YouTube Giải thích (8-12 phút)"
     }
   ]
 }`;
 
     let videoSuggestions = [];
     try {
-        logger.info('[Trend Engine] Đang tổng hợp gợi ý chủ đề video từ các trend nóng nhất...');
+        logger.info('[Trend Engine] Đang tổng hợp chủ đề video chuyên sâu từ Top Trend...');
         const aiRes = await gateway.executeTask('TRENDS_IDEAS', prompt);
         if (aiRes && Array.isArray(aiRes.video_suggestions)) {
             videoSuggestions = aiRes.video_suggestions;
