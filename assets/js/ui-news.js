@@ -80,7 +80,7 @@ function renderGroupedItems(container, items, regionLabel) {
         });
 
         if (quickItems.length > 0) {
-            container.appendChild(renderQuickBriefsCard(quickItems, `${regionLabel} - Bản tin lúc ${group.hourStr}`));
+            container.appendChild(renderQuickBriefsCard(quickItems, `${regionLabel} • ${group.hourStr}`));
         }
     });
 }
@@ -126,9 +126,9 @@ export function renderQuickBriefsCard(quickItems, regionLabel) {
     card.innerHTML = `
         <div class="news-meta">
             <span class="news-tag" style="background: rgba(15, 118, 110, 0.1); color: var(--md-sys-color-surface-variant);">${escapeHtml(regionLabel)}</span>
-            <span>${quickItems.length} bản tin</span>
+            <span>${quickItems.length} mục</span>
         </div>
-        <h3><span class="material-icons-round" style="vertical-align: middle; color: var(--md-sys-color-surface-variant); font-size: 20px;">bolt</span> Điểm tin nhanh & Cập nhật</h3>
+        <h3><span class="material-icons-round" style="vertical-align: middle; color: var(--md-sys-color-surface-variant); font-size: 20px;">bolt</span> Ghi chú nhanh & Cập nhật</h3>
         <p>Tổng hợp ${quickItems.length} sự kiện vắn tắt...</p>
         <div class="news-footer">
             <span class="material-icons-round" style="font-size: 15px; color: var(--md-sys-color-surface-variant);">format_list_bulleted</span> Nhấn để xem chi tiết
