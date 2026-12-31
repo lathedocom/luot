@@ -15,7 +15,7 @@
       "history_labels": [
         "Hiện tại"
       ],
-      "updated_at": 1798623070194,
+      "updated_at": 1798726024621,
       "display_source": "Giá tham chiếu",
       "status": "online",
       "is_alert": false,
@@ -27,16 +27,16 @@
       "category": "🛒 Chi phí sinh hoạt & Thiết yếu",
       "type": "daily",
       "unit": "VNĐ/kg",
-      "price": "52.000",
+      "price": "53.000",
       "change_percent": "0%",
       "trend": "→",
       "history": [
-        52000
+        53000
       ],
       "history_labels": [
         "Hiện tại"
       ],
-      "updated_at": 1798623070196,
+      "updated_at": 1798726024622,
       "display_source": "Báo chí (Google News)",
       "status": "online",
       "is_alert": false,
@@ -57,7 +57,7 @@
       "history_labels": [
         "Hiện tại"
       ],
-      "updated_at": 1798623070196,
+      "updated_at": 1798726024623,
       "display_source": "Báo chí (Google News)",
       "status": "online",
       "is_alert": false,
@@ -258,16 +258,16 @@
       "category": "📈 Tài chính & Tài sản",
       "type": "daily",
       "unit": "Tr/lượng",
-      "price": "133,2",
+      "price": "133,1",
       "change_percent": "0%",
       "trend": "→",
       "history": [
-        133.2
+        133.1
       ],
       "history_labels": [
         "Hiện tại"
       ],
-      "updated_at": 1798623070201,
+      "updated_at": 1798726024624,
       "display_source": "Báo chí (Google News)",
       "status": "online",
       "is_alert": false,
@@ -365,10 +365,10 @@
       "color": "#10b981",
       "trend_icon": "↑",
       "reasons": [
-        "Dữ liệu duy trì ổn định theo chu kỳ."
+        "Việc ra mắt sàn giao dịch tiền điện tử nội địa giúp chính thức hóa hoạt động giao dịch và quản lý tài sản số tại Việt Nam."
       ],
       "target_audience": "Người tiêu dùng, Hộ gia đình",
-      "meaning": "Áp lực giá cả ổn định, dễ thở hơn cho người dân.",
+      "meaning": "Người dân có thêm công cụ để đa dạng hóa danh mục tài chính, hỗ trợ việc quản lý nguồn vốn cá nhân trước các áp lực về chi phí sinh hoạt.",
       "impact_level": "🟢 Thấp",
       "duration": "Ngắn & Trung hạn"
     },
@@ -392,48 +392,48 @@
       "id": "viec_lam",
       "name": "Thị trường việc làm",
       "icon": "💼",
-      "score": 0,
-      "status": "Bình thường / Ổn định",
-      "color": "#facc15",
-      "trend_icon": "→",
+      "score": 60,
+      "status": "Cải thiện mạnh",
+      "color": "#10b981",
+      "trend_icon": "↑",
       "reasons": [
         "Dữ liệu duy trì ổn định theo chu kỳ."
       ],
       "target_audience": "Người lao động, Sinh viên mới ra trường",
       "meaning": "Nhiều cơ hội việc làm mở ra, dễ thỏa thuận lương.",
-      "impact_level": "🟢 Thấp",
+      "impact_level": "🔴 Cao (Tích cực)",
       "duration": "Trung & Dài hạn"
     },
     {
       "id": "san_xuat",
       "name": "Sản xuất & Công nghiệp",
       "icon": "🏭",
-      "score": 0,
-      "status": "Bình thường / Ổn định",
-      "color": "#facc15",
-      "trend_icon": "→",
+      "score": 20,
+      "status": "Đang cải thiện",
+      "color": "#10b981",
+      "trend_icon": "↑",
       "reasons": [
-        "Dữ liệu duy trì ổn định theo chu kỳ."
+        "1 câu nguyên nhân rút ra từ sự kiện"
       ],
       "target_audience": "Doanh nghiệp sản xuất, Công nhân",
-      "meaning": "Nhà máy hoạt động hết công suất, nhu cầu tuyển dụng tăng cao.",
-      "impact_level": "🟢 Thấp",
+      "meaning": "1 câu hệ quả thực tiễn cho doanh nghiệp/người dân",
+      "impact_level": "🟡 Trung bình",
       "duration": "Trung hạn"
     },
     {
       "id": "thuong_mai",
       "name": "Thương mại & XNK",
       "icon": "🚢",
-      "score": 0,
-      "status": "Bình thường / Ổn định",
-      "color": "#facc15",
-      "trend_icon": "→",
+      "score": 40,
+      "status": "Đang cải thiện",
+      "color": "#10b981",
+      "trend_icon": "↑",
       "reasons": [
         "Dữ liệu duy trì ổn định theo chu kỳ."
       ],
       "target_audience": "Doanh nghiệp xuất nhập khẩu, Logistics",
       "meaning": "Đơn hàng quốc tế tăng, dòng tiền ngoại tệ đổ về tích cực.",
-      "impact_level": "🟢 Thấp",
+      "impact_level": "🟡 Trung bình",
       "duration": "Trung hạn"
     },
     {
@@ -488,7 +488,7 @@
       "id": "tai_chinh",
       "name": "Thị trường tài chính",
       "icon": "📈",
-      "score": 0,
+      "score": 16,
       "status": "Bình thường / Ổn định",
       "color": "#facc15",
       "trend_icon": "→",

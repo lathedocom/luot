@@ -1,5 +1,5 @@
 {
-  "last_reset": "2026-12-30",
+  "last_reset": "2026-12-31",
   "usage": {
     "text-embedding-004": {
       "rpd": 0,
@@ -82,24 +82,24 @@
       "rpmMinuteKey": ""
     },
     "gemma-4-26b-a4b-it": {
-      "rpd": 70,
-      "rpm": 1,
-      "promptTokens": 12838,
-      "completionTokens": 27678,
+      "rpd": 79,
+      "rpm": 3,
+      "promptTokens": 30063,
+      "completionTokens": 61389,
       "cost": 0,
-      "successCount": 4812,
-      "failCount": 866,
-      "rpmMinuteKey": "2026-12-30T09:31"
+      "successCount": 4864,
+      "failCount": 893,
+      "rpmMinuteKey": "2026-12-31T14:08"
     },
     "gemini-embedding-2": {
       "rpd": 1,
       "rpm": 1,
-      "promptTokens": 1872,
+      "promptTokens": 3554,
       "completionTokens": 0,
       "cost": 0,
-      "successCount": 229,
+      "successCount": 230,
       "failCount": 81,
-      "rpmMinuteKey": "2026-12-30T09:00"
+      "rpmMinuteKey": "2026-12-31T13:29"
     },
     "llama-3.3-70b-versatile": {
       "rpd": 0,
@@ -132,11 +132,11 @@
       "failCount": 2
     },
     "gemini-3.7-flash": {
-      "rpd": 1,
-      "rpm": 1,
-      "rpmMinuteKey": "2026-12-30T09:35",
-      "promptTokens": 1968,
-      "completionTokens": 788,
+      "rpd": 0,
+      "rpm": 0,
+      "rpmMinuteKey": "",
+      "promptTokens": 0,
+      "completionTokens": 0,
       "cost": 0,
       "successCount": 33,
       "failCount": 164
@@ -162,23 +162,23 @@
       "failCount": 30
     },
     "gemma-4-31b-it": {
-      "rpd": 27,
+      "rpd": 3,
       "rpm": 1,
-      "rpmMinuteKey": "2026-12-30T09:31",
-      "promptTokens": 2368,
-      "completionTokens": 2798,
+      "rpmMinuteKey": "2026-12-31T14:04",
+      "promptTokens": 582,
+      "completionTokens": 630,
       "cost": 0,
-      "successCount": 29,
-      "failCount": 43
+      "successCount": 30,
+      "failCount": 45
     },
     "gemini-3.5-flash-lite": {
-      "rpd": 56,
+      "rpd": 65,
       "rpm": 1,
-      "rpmMinuteKey": "2026-12-30T09:35",
-      "promptTokens": 27836,
-      "completionTokens": 12870,
+      "rpmMinuteKey": "2026-12-31T14:07",
+      "promptTokens": 33098,
+      "completionTokens": 14468,
       "cost": 0,
-      "successCount": 840,
+      "successCount": 905,
       "failCount": 120
     },
     "gemini-3.5-flash": {
@@ -192,13 +192,23 @@
       "failCount": 1
     },
     "openai/gpt-oss-20b": {
-      "rpd": 6,
-      "rpm": 1,
-      "rpmMinuteKey": "2026-12-30T09:31",
-      "promptTokens": 3598,
-      "completionTokens": 901,
+      "rpd": 0,
+      "rpm": 0,
+      "rpmMinuteKey": "",
+      "promptTokens": 0,
+      "completionTokens": 0,
       "cost": 0,
       "successCount": 6,
+      "failCount": 0
+    },
+    "gemini-3.8-flash": {
+      "rpd": 2,
+      "rpm": 1,
+      "rpmMinuteKey": "2026-12-31T14:10",
+      "promptTokens": 3802,
+      "completionTokens": 4302,
+      "cost": 0,
+      "successCount": 2,
       "failCount": 0
     }
   }
