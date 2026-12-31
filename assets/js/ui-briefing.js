@@ -3,8 +3,36 @@
 // ==========================================================================
 import { escapeHtml } from './utils.js';
 
+function sanitizeBriefingHtml(rawHtml) {
+    const template = document.createElement('template');
+    template.innerHTML = rawHtml;
+
+    // Xóa các thẻ nguy hiểm
+    template.content.querySelectorAll('script, iframe, object, embed, form, link, meta').forEach(el => el.remove());
+
+    // Xóa thuộc tính sự kiện (onclick, onerror...) và link javascript:
+    template.content.querySelectorAll('*').forEach(el => {
+        Array.from(el.attributes).forEach(attr => {
+            const name = attr.name.toLowerCase();
+            const val = attr.value.trim().toLowerCase();
+            if (name.startsWith('on') || ((name === 'href' || name === 'src') && val.startsWith('javascript:'))) {
+                el.removeAttribute(attr.name);
+            }
+        });
+    });
+
+    return template.innerHTML;
+}
+
 function formatBriefingText(text) {
     if (!text) return '';
+
+    // Nếu backend trả về sẵn cấu trúc HTML (div, h3, p, ul...) -> làm sạch XSS và render trực tiếp
+    if (/<(div|h[1-6]|p|ul|ol|li|section|article)\b/i.test(text)) {
+        return sanitizeBriefingHtml(text);
+    }
+
+    // Nếu là văn bản thuần (plain text / markdown) -> escapeHtml và chia đoạn
     const paragraphs = text.split('\n').filter(p => p.trim() !== '');
     let html = '';
 
@@ -12,19 +40,16 @@ function formatBriefingText(text) {
         let trimmed = escapeHtml(p.trim());
         if (!trimmed) return;
 
-        // Giới hạn độ dài để tránh nhận diện nhầm đoạn văn dài thành tiêu đề
         const isHeading = trimmed.length < 80 && (
-            /^[\uD83C-\uDBFF\uDC00-\uDFFF]/.test(trimmed) || 
+            /^[\uD83C-\uDBFF\uDC00-\uDFFF]/.test(trimmed) ||
             /^([A-ZĐÁÀẢÃẠÂẤẦẨẪẬĂẮẰẲẴẶÉÈẺẼẸÊẾỀỂỄỆÍÌỈĨỊÓÒỎÕỌÔỐỒỔỖỘƠỚỜỞỠỢÚÙỦŨỤƯỨỪỬỮỰÝỲỶỸỴ0-9\s]+):/.test(trimmed) ||
             (trimmed === trimmed.toUpperCase() && trimmed.length < 40)
         );
 
         if (isHeading) {
-            // ĐÃ BỎ HẲN style highlight (background, padding, border-left)
-            // Chỉ giữ lại in đậm, màu primary và khoảng cách dòng cho rõ ràng
             html += `
                 <div style="
-                    color: var(--md-sys-color-primary, #3b82f6);
+                    color: var(--md-sys-color-primary);
                     margin: 24px 0 8px 0;
                     font-size: 15px;
                     font-weight: 700;
@@ -35,11 +60,11 @@ function formatBriefingText(text) {
                 </div>
             `;
         } else {
-            html += `<p style="margin-bottom: 16px; line-height: 1.7; font-size: 15px; color: var(--md-sys-color-on-surface, #e3e3e3); text-align: justify; opacity: 0.95;">${trimmed}</p>`;
+            html += `<p style="margin-bottom: 16px; line-height: 1.7; font-size: 15px; color: var(--md-sys-color-on-surface); text-align: justify; opacity: 0.95;">${trimmed}</p>`;
         }
     });
 
-    html = html.replace(/\*\*(.*?)\*\*/g, '<strong style="color: var(--md-sys-color-primary, #a8c7fa); font-weight: 700;">$1</strong>');
+    html = html.replace(/\*\*(.*?)\*\*/g, '<strong style="color: var(--md-sys-color-primary); font-weight: 700;">$1</strong>');
     return html;
 }
 
