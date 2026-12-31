@@ -179,7 +179,7 @@ function initViewAllButton() {
         
         if (!isViewingAll) {
             btn.setAttribute('data-view-all', 'true');
-            btn.innerHTML = `Bản tin rút gọn <span class="material-icons-round" style="font-size: 16px;">unfold_less</span>`;
+            btn.innerHTML = `Chế độ rút gọn <span class="material-icons-round" style="font-size: 16px;">unfold_less</span>`;
             // Lấy Global Data qua Getter thay vì đọc trực tiếp biến
             renderNewsFeed(getGlobalNewsData()); 
         } else {
