@@ -21,7 +21,11 @@ function sanitizeBriefingHtml(rawHtml) {
         });
     });
 
-    return template.innerHTML;
+    // Chuẩn hóa từ ngữ mang tính báo chí ở các dữ liệu lịch sử cũ
+    return template.innerHTML
+        .replace(/Bản tin 24h/gi, 'Tổng hợp 24h')
+        .replace(/bản tin tiếp theo/gi, 'bản tổng hợp tiếp theo')
+        .replace(/LƯỚT sẽ tiếp tục theo dõi sát sao và cập nhật nhanh chóng[^<]*/gi, 'Ghi chú: Dữ liệu tổng hợp tự động phục vụ tham khảo và nghiên cứu cá nhân.');
 }
 
 function formatBriefingText(text) {
@@ -77,7 +81,7 @@ function renderBriefingContent(briefingText) {
         briefingContainer.innerHTML = `
             <div style="text-align: center; padding: 32px 16px; color: inherit; opacity: 0.7; font-style: italic;">
                 <span class="material-icons-round" style="font-size: 32px; display: block; margin-bottom: 8px; opacity: 0.5;">article</span>
-                Chưa có bản tin tóm tắt.
+                Chưa có dữ liệu tổng hợp.
             </div>`;
         return;
     }
